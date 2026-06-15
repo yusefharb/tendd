@@ -7,3 +7,10 @@ package-lock.json
 *.db
 *.log
 data/
+create-repo.js
+do-git-push.js
+force-push.js
+./git-push-inner.sh
+./do-git-push.js
+./create-repo.js
+./force-push.js
