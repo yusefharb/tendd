@@ -1,0 +1,25 @@
+{
+  "services": [
+    {
+      "name": "Tap Repair/Replacement",
+      "base_price": 60,
+      "price_range": "£60 - £120",
+      "notes": "Depends on access and type of tap."
+    },
+    {
+      "name": "Toilet Repair",
+      "base_price": 80,
+      "price_range": "£80 - £150",
+      "notes": "Includes basic parts like syphon or fill valve."
+    },
+    {
+      "name": "Bathroom Retile",
+      "unit": "sq meter",
+      "price_per_unit": 40,
+      "min_price": 300,
+      "notes": "Excludes cost of tiles."
+    }
+  ],
+  "emergency_surcharge": 50,
+  "call_out_fee": 40
+}

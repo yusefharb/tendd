@@ -1,0 +1,66 @@
+{
+  "slug": "pristine-plumbing",
+  "businessName": "Pristine Plumbing & Heating",
+  "ownerName": "John Doe",
+  "businessType": "Plumber",
+  "services": [
+    "Emergency Leak Repair",
+    "Boiler Installation",
+    "Bathroom Remodelling",
+    "Drain Unblocking",
+    "Pipe Maintenance"
+  ],
+  "area": "London and surrounding areas",
+  "phone": "+44 7700 900000",
+  "email": "john@pristineplumbing.co.uk",
+  "color": "#2563eb",
+  "about": "With over 15 years of experience, Pristine Plumbing & Heating provides reliable and professional services to homes and businesses across London. We pride ourselves on our punctuality, quality of work, and transparent pricing.",
+  "seo": {
+    "title": "Expert Plumber in London | Pristine Plumbing & Heating",
+    "description": "Need a reliable plumber in London? Pristine Plumbing & Heating offers 24/7 emergency leak repair, boiler installation, and more. 15+ years experience. Call now!",
+    "keywords": "plumber london, emergency plumber, boiler repair, bathroom remodeling"
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1581244276823-86f7a636ffbd?q=80&w=2070&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1504148455328-497c5efdf13a?q=80&w=1978&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1621905252507-b35222073bd2?q=80&w=2070&auto=format&fit=crop"
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Sarah Jenkins",
+      "comment": "John arrived on time and fixed our leak in no time. Highly recommended!",
+      "rating": 5
+    },
+    {
+      "name": "Mark Thompson",
+      "comment": "Great service and very professional. The new boiler installation was seamless.",
+      "rating": 5
+    }
+  ],
+  "pricingRules": {
+    "services": [
+      {
+        "name": "Emergency Leak Repair",
+        "base_price": 80,
+        "price_range": "£80 - £150",
+        "notes": "Plus materials if needed."
+      },
+      {
+        "name": "Boiler Installation",
+        "base_price": 1800,
+        "price_range": "£1,800 - £3,500",
+        "notes": "Depends on boiler model and home size."
+      },
+      {
+        "name": "Drain Unblocking",
+        "base_price": 90,
+        "price_range": "£90 - £180",
+        "notes": "Standard residential drains."
+      }
+    ],
+    "emergency_surcharge": 50,
+    "call_out_fee": 40
+  }
+}

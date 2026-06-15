@@ -1,0 +1,9 @@
+node_modules/
+dist/
+package-lock.json
+*.tar.gz
+*.sh
+.env
+*.db
+*.log
+data/

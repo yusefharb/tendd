@@ -1,0 +1,67 @@
+{
+  "slug": "green-leaf-landscaping",
+  "businessName": "GreenLeaf Landscaping",
+  "ownerName": "Oliver Green",
+  "businessType": "Landscaper",
+  "services": [
+    "Garden Design",
+    "Paving & Patios",
+    "Fencing",
+    "Turfing & Artificial Grass",
+    "Tree Surgery"
+  ],
+  "area": "Bristol & North Somerset",
+  "phone": "+44 117 000 0000",
+  "email": "info@greenleaflandscaping.co.uk",
+  "color": "#16a34a",
+  "about": "GreenLeaf Landscaping transforms outdoor spaces into beautiful, functional gardens. Oliver and his team specialize in bespoke designs and high-quality landscaping services across Bristol.",
+  "seo": {
+    "title": "Bespoke Garden Design in Bristol | GreenLeaf Landscaping",
+    "description": "Professional landscaping in Bristol. From patios to garden design, GreenLeaf brings your outdoor vision to life. Get a free quote today!",
+    "keywords": "landscaper bristol, garden design, paving bristol, artificial grass"
+  },
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1558904541-efa8c1965f1e?q=80&w=2070&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1598902108854-10e335adac99?q=80&w=2070&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1584479898061-15742e14f50d?q=80&w=2070&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?q=80&w=2070&auto=format&fit=crop"
+    ]
+  },
+  "testimonials": [
+    {
+      "name": "Sarah Miller",
+      "comment": "Our garden has been transformed! The patio looks amazing and the team was so professional.",
+      "rating": 5
+    },
+    {
+      "name": "James Bond",
+      "comment": "Exceptional eye for detail. Oliver really understood our vision for the space.",
+      "rating": 5
+    }
+  ],
+  "pricingRules": {
+    "services": [
+      {
+        "name": "Paving & Patios",
+        "unit": "sq meter",
+        "price_per_unit": 120,
+        "price_range": "£120 - £200 per sqm",
+        "notes": "Depends on material choice."
+      },
+      {
+        "name": "Fencing",
+        "unit": "panel",
+        "price_per_unit": 80,
+        "price_range": "£80 - £150 per panel",
+        "notes": "Includes installation."
+      },
+      {
+        "name": "Garden Design",
+        "base_price": 500,
+        "price_range": "£500 - £2,500",
+        "notes": "Full design package."
+      }
+    ]
+  }
+}
