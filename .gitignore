@@ -14,3 +14,5 @@ force-push.js
 ./do-git-push.js
 ./create-repo.js
 ./force-push.js
+*.sh
+*.js
